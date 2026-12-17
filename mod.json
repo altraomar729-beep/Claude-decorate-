@@ -1,0 +1,34 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081",
+    "mac": "2.2081",
+    "ios": "2.2081"
+  },
+  "id": "yourname.claude-decorator",
+  "name": "Claude Decorator",
+  "version": "v0.1.0",
+  "developer": "yourname",
+  "description": "Describe a style and Claude decorates your layout in the editor.",
+  "settings": {
+    "api-key": {
+      "type": "string",
+      "name": "Anthropic API Key",
+      "description": "Get one at console.anthropic.com. Stored only on your device.",
+      "default": ""
+    },
+    "model": {
+      "type": "string",
+      "name": "Model",
+      "default": "claude-sonnet-5-5"
+    },
+    "max-objects": {
+      "type": "int",
+      "name": "Max objects per request",
+      "default": 300,
+      "min": 20,
+      "max": 1500
+    }
+  }
+}
